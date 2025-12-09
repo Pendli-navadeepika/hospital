@@ -1,0 +1,87 @@
+ :root{
+            --bg1: #0f172a;
+            --bg2: #0f344f;
+            --card: #ffffff;
+            --accent: #0ea5a4;
+            --muted: #6b7280;
+            --input-bg: #f8fafc;
+        }
+        html,body{
+            height:100%;
+            margin:0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg,var(--bg1),var(--bg2));
+            color:#0f172a;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+        }
+        .page-wrap{
+            min-height:100%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            padding:40px 20px;
+        }
+        .card{
+            width:100%;
+            max-width:780px;
+            background: rgba(255,255,255,0.98);
+            border-radius:12px;
+            box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+            padding:28px 32px;
+            box-sizing:border-box;
+        }
+        h1{margin:0 0 12px 0; color:var(--bg1)}
+        p.lead{margin:0 0 18px 0; color:var(--muted)}
+        form .row{
+            display:flex;
+            gap:16px;
+        }
+        label{
+            display:block;
+            font-weight:600;
+            margin-bottom:6px;
+            font-size:0.95rem;
+        }
+        .field{
+            margin-bottom:14px;
+            flex:1 1 0;
+        }
+        input[type="text"], input[type="number"], input[type="email"], input[type="date"], textarea{
+            width:100%;
+            padding:10px 12px;
+            border-radius:8px;
+            border:1px solid rgba(15,23,42,0.08);
+            background:var(--input-bg);
+            box-sizing:border-box;
+            font-size:0.95rem;
+            color:var(--bg1);
+        }
+        textarea{min-height:90px; resize:vertical}
+        .actions{
+            display:flex;
+            justify-content:flex-end;
+            gap:12px;
+            margin-top:8px;
+        }
+        .btn{
+            padding:10px 16px;
+            border-radius:10px;
+            font-weight:600;
+            border:none;
+            cursor:pointer;
+        }
+        .btn-primary{
+            background:linear-gradient(90deg,var(--accent),#06b6d4);
+            color:white;
+            box-shadow:0 6px 18px rgba(14,165,164,0.2);
+        }
+        .btn-secondary{
+            background:transparent;
+            color:var(--bg1);
+            border:1px solid rgba(15,23,42,0.06);
+        }
+        @media (max-width:640px){
+            .row{flex-direction:column}
+            .actions{justify-content:stretch}
+        }
